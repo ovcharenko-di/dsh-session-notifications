@@ -1,0 +1,7 @@
+# Слой бандла dsh-session-notifications: одна строка плагина.
+# Браузерная часть (dsh.client в package.json) следит за статусом сессий и
+# показывает системное уведомление Chrome, когда сессия остановилась.
+# Хостовой половине (index.js) работы не нужно: ни маршрутов, ни модели.
+- insert:
+    - id: dsh-session-notifications
+      name: 'dsh-session-notifications'

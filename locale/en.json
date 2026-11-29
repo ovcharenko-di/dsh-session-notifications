@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Session notifications",
+    "description": "Shows a Chrome system notification when a session stops and waits for you, so a minimized window still tells you the turn has finished. The permission prompt appears on page load; if Chrome skips it, the plugin asks again on your first click or keypress. Notifications work while the harness page is open; a closed tab or a stopped harness process sends none.",
+    "detail": "docs/DETAIL.md"
+  }
+}
